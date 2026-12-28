@@ -78,12 +78,6 @@ passwordGenerator/
 - Conditional Rendering
 - Dynamic State Management
 
-## 👩‍💻 Author
 
-**Rajni**
-
-- GitHub: [@rajni-dtu](https://github.com/rajni-dtu)
-
----
 
 ⭐ If you find this project useful, consider giving it a star!

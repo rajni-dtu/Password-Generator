@@ -30,7 +30,7 @@ A simple and interactive **Password Generator** built using React.js. Generate r
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Password-Generator.git
+git clone https://github.com/rajni-dtu/Password-Generator.git
 ```
 
 Navigate to the project directory:
